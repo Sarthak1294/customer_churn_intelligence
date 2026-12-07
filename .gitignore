@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Testing cache
+.pytest_cache/
+
+# Experiment tracking
+mlruns/
+
+# Trained model files
+models/*.pkl
+models/*.joblib
+
+# Processed datasets
+data/processed/
